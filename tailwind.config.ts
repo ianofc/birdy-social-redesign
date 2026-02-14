@@ -57,6 +57,10 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        bird: {
+          premium: "hsl(var(--bird-premium-bg))",
+          "premium-foreground": "hsl(var(--bird-premium-fg))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
